@@ -1,0 +1,46 @@
+#howItWorks {
+    width: 100%;
+    padding: 40px;
+    background: linear-gradient(0deg, #498499, #103077);
+}
+
+#howItWorks .container {
+    padding: 30px;
+    width: 100%;
+}
+
+#howItWorks .container h2{
+    color:white;
+}
+
+.info-container {
+    padding: 60px 0;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 15px;
+}
+
+.info-container .letter{
+    font-family: var(--style-4);
+    font-size: 90px;
+    text-align: center;
+    color: white;
+    text-shadow: 3px 3px black;
+    margin: 0 0 30px;
+}
+
+.info-container .word{
+    font-family: var(--style-2);
+    font-size: var(--h3);
+    font-weight: bold;
+    text-align: center;
+    color: var(--highlight-color);
+    text-shadow: 2px 2px black;
+}
+
+.info-container .description{
+    text-shadow: none;
+    font-size: 18px;
+    font-weight: lighter;
+    text-align: center;
+}

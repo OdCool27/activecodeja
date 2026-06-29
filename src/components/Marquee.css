@@ -1,0 +1,43 @@
+#marquee{
+    background: var(--dark-blue);
+    height: 80px;
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    align-items: center;
+}
+
+#marquee .container{
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+}
+
+.marquee-track{
+    width: max-content;
+    animation: scroll 15s linear infinite;
+    white-space: nowrap;
+}
+
+.marquee-text{
+    color: white;
+    font-size: 24px;
+    font-family: var(--style-1);
+    letter-spacing: 2px;
+}
+
+.separator{
+    color: white;
+    font-size: 40px;
+    padding: 0 30px;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}

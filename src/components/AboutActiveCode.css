@@ -1,0 +1,61 @@
+#aboutActiveCode {
+    position: relative;
+    width: 100%;
+    padding: 40px;
+}
+
+#aboutActiveCode .container {
+    padding: 40px;
+    width: 100%;
+}
+
+#aboutActiveCode .container .subheading{
+    color: var(--primary-color)
+}
+
+#aboutActiveCode .container .subtext{
+    color: var(--primary-color)
+}
+
+#aboutActiveCode .container .points{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+#aboutActiveCode .container .points .point{
+    display: flex;
+    gap: 20px;
+    align-items: start;
+    max-width: 450px;
+}
+
+#aboutActiveCode .container .points .point .bullet{
+    width: 25px;
+    height: 25px;
+}
+
+#aboutActiveCode .container .points .point .bullet img{
+    width: 100%;
+    height: auto;
+}
+
+#aboutActiveCode .container .points .point p{
+    color: var(--primary-color);
+    text-shadow: none;
+    font-weight: bold;
+    margin: 0;
+}
+
+#aboutActiveCode .container .points .point .mini-text{
+    color: grey;
+    font-weight: lighter;
+}
+
+
+
+.program-container{
+    position: absolute;
+    top: 50px;
+    right: 35px;
+}

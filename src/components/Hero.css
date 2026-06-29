@@ -1,0 +1,112 @@
+#hero {
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    position: relative;
+}
+
+#text-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 3;
+    padding: 0 50px;
+}
+
+#overlay{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #02323B;
+    opacity: 0.9;
+
+}
+
+#hero-image{
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: grid;
+}
+
+.hero-skeleton{
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        #d9d9d9 25%,
+        #f0f0f0 50%,
+        #d9d9d9 75%,
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+
+#hero-image img {
+    grid-area: 1 / 1;
+    display: block;
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.hero-slide {
+    opacity: 0;
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+
+h1{
+    font-family: var(--style-1);
+    font-size: var(--h1);
+    color: white;
+    text-shadow: 3px 3px black;
+    margin: 0;
+}
+
+p{
+    font-family: var(--style-2);
+    font-size: 24px;
+    color: white;
+    margin-top: 15px;
+    text-shadow: 3px 3px black;
+}
+
+.button-group{
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+
+.cursor {
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}

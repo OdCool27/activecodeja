@@ -1,0 +1,85 @@
+.programWindow {
+    width: 500px;
+    height: 500px;
+    border-radius: 25px 25px 30px 30px;
+    border: 1px solid grey;
+}
+
+.window-border{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.windowHead{
+    width: 100%;
+    height: 40px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.windowHead p{
+    padding-left: 20px;
+    text-shadow: none;
+    font-size: 16px;
+    font-family: var(--style-2);
+    color: black;
+
+}
+
+.window-border .container{
+    background: black;
+    height: 100%;
+    border-radius: 0 0 30px 30px;
+}
+
+.window-border .container p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.shapes{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding-right: 15px;
+}
+
+.shapes .circle:nth-child(3){
+    background: #FF605C;
+}
+
+.shapes .circle:nth-child(2){
+    background: #FFBD44;
+}
+
+.shapes .circle:first-child{
+    background: #00CA4E;
+}
+
+.circle{
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+}
+
+.comment{
+    color: grey;
+}
+
+.function{
+    color: darkgoldenrod;
+}
+
+.keyword{
+    color: #2497f4;
+}
+
+.string{
+    color: #33eda0;
+}
