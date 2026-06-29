@@ -55,6 +55,15 @@
     justify-content: center;
 }
 
+@media (max-width: 1024px){
+    .notAvailable{
+        width: 130px;
+        height: 30px;
+        top: 15px;
+        right: 10px;
+    }
+}
+
 .notAvailable span{
     color: white;
     font-weight: bold;

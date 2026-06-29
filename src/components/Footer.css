@@ -15,6 +15,7 @@
     padding: 20px;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 
 .social-links{
@@ -46,6 +47,13 @@ hr{
     min-width: 300px;
     display: flex;
     flex-direction: column;
+}
+
+@media (max-width: 1024px) {
+    .column{
+        width: 280px;
+        padding-bottom: 30px;
+    }
 }
 
 .column p{

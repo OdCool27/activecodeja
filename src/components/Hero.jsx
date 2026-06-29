@@ -75,9 +75,9 @@ function Hero(){
                 <h1>{displayText}
                     <span className="cursor">|</span>
                     <br/>Your Business</h1>
-                <p>We deliver end-to-end technology<br></br>
-                     solutions, from stunning websites<br></br>
-                     and custom web apps to AI integration,<br></br>
+                <p>We deliver end-to-end technology
+                     solutions, from stunning websites
+                     and custom web apps to AI integration,
                      all engineered to scale your business.
                 </p>
                 <div className="button-group">

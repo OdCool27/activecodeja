@@ -1,19 +1,58 @@
 import './Nav.css'
-import {Link} from "react-router";
+import { useEffect, useState } from "react";
+import { Link } from "react-router";
 import logo from '../assets/ActiveCode_Logo.png'
 import ig from '../assets/ig.png'
 import github from '../assets/github.png'
 import linkedin from '../assets/linkedin.png'
 
-let links = {
-    "ig-link": "https://www.instagram.com/",
-    "github-link": "https://github.com/",
-}
+const navigationLinks = [
+    { to: "/", label: "Home" },
+    { to: "/services", label: "Services" },
+    { to: "/contact", label: "Contact" },
+    { to: "/about", label: "About" },
+];
 
 function Nav(){
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+    useEffect(() => {
+        const mediaQuery = window.matchMedia('(min-width: 821px)');
+
+        const handleViewportChange = (event) => {
+            if (event.matches) {
+                setIsMenuOpen(false);
+            }
+        };
+
+        handleViewportChange(mediaQuery);
+        mediaQuery.addEventListener('change', handleViewportChange);
+
+        return () => {
+            mediaQuery.removeEventListener('change', handleViewportChange);
+        };
+    }, []);
+
+    useEffect(() => {
+        if (!isMenuOpen) {
+            return undefined;
+        }
+
+        const handleEscape = (event) => {
+            if (event.key === 'Escape') {
+                setIsMenuOpen(false);
+            }
+        };
+
+        window.addEventListener('keydown', handleEscape);
+
+        return () => {
+            window.removeEventListener('keydown', handleEscape);
+        };
+    }, [isMenuOpen]);
 
     return (
-        <section id="nav">
+        <nav id="nav" aria-label="Primary navigation">
             <div className="container">
                 <div className="nav-logo">
                     <Link to="/">
@@ -22,19 +61,54 @@ function Nav(){
                 </div>
 
                 <div className="nav-links">
-                    <Link to="/">Home</Link>
-                    <Link to="/services">Services</Link>
-                    <Link to="/contact">Contact</Link>
-                    <Link to="/about">About</Link>
+                    {navigationLinks.map((link) => (
+                        <Link key={link.to} to={link.to}>
+                            {link.label}
+                        </Link>
+                    ))}
                 </div>
 
-                <div className="socials">
-                    <img src={github} alt="github-link"></img>
-                    <img src={ig} alt="ig-link"></img>
-                    <img src={linkedin} alt="linkedin-link"></img>
+                <div className="nav-actions">
+                    <button
+                        type="button"
+                        className={`nav-toggle ${isMenuOpen ? 'is-open' : ''}`}
+                        aria-expanded={isMenuOpen}
+                        aria-controls="mobile-navigation"
+                        aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                        onClick={() => setIsMenuOpen((open) => !open)}
+                    >
+                        <span className="nav-toggle-bar"></span>
+                        <span className="nav-toggle-bar"></span>
+                        <span className="nav-toggle-bar"></span>
+                    </button>
+
+                    <div className="socials">
+                        <img src={github} alt="github-link"></img>
+                        <img src={ig} alt="ig-link"></img>
+                        <img src={linkedin} alt="linkedin-link"></img>
+                    </div>
                 </div>
             </div>
-        </section>
+
+            <div
+                id="mobile-navigation"
+                className={`mobile-nav-panel ${isMenuOpen ? 'is-open' : ''}`}
+                aria-hidden={!isMenuOpen}
+            >
+                <div className="mobile-nav-links">
+                    {navigationLinks.map((link) => (
+                        <Link
+                            key={link.to}
+                            to={link.to}
+                            tabIndex={isMenuOpen ? 0 : -1}
+                            onClick={() => setIsMenuOpen(false)}
+                        >
+                            {link.label}
+                        </Link>
+                    ))}
+                </div>
+            </div>
+        </nav>
     )
 }
 

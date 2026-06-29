@@ -9,6 +9,16 @@
     width: 100%;
 }
 
+@media (max-width: 1024px){
+    #howItWorks{
+        padding: 10px;
+    }
+
+    #howItWorks .container {
+        padding: 10px;
+    }
+}
+
 #howItWorks .container h2{
     color:white;
 }
@@ -43,4 +53,18 @@
     font-size: 18px;
     font-weight: lighter;
     text-align: center;
+}
+
+
+@media (max-width: 820px){
+    #howItWorks .container{
+        padding: 80px 10px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .info-container{
+        flex-wrap: wrap;
+    }
 }
