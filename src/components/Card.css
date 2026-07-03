@@ -25,7 +25,7 @@
     width: 120px;
     height: 120px;
     margin: 10px;
-    border-radius: 10px;
+    border-radius: 20px;
     background: #fff;
     padding: 10px;
     box-shadow: 2px -2px #858484;
@@ -62,6 +62,12 @@
         top: 15px;
         right: 10px;
     }
+
+    .card-icon{
+        width: 90px;
+        height: 90px;
+    }
+
 }
 
 .notAvailable span{

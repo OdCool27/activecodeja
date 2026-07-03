@@ -62,9 +62,16 @@
     align-items: center;
 }
 
-.socials > *{
+
+
+.socials a > *{
     width: 30px;
     height: 30px;
+    transition: 0.3s ease-in-out;
+}
+
+.socials a > *:hover{
+    filter: invert(1);
 }
 
 .nav-toggle{

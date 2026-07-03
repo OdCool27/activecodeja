@@ -83,9 +83,9 @@ function Nav(){
                     </button>
 
                     <div className="socials">
-                        <img src={github} alt="github-link"></img>
-                        <img src={ig} alt="ig-link"></img>
-                        <img src={linkedin} alt="linkedin-link"></img>
+                        <a href = "https://github.com/activecodeja" target="_blank"><img src={github} alt="github-link"></img></a>
+                        <a href="https://www.instagram.com/activecodeja/" target="_blank"><img src={ig} alt="ig-link"></img></a>
+                        <a href="https://www.linkedin.com/company/activecodeja" target="_blank"><img src={linkedin} alt="linkedin-link"></img></a>
                     </div>
                 </div>
             </div>

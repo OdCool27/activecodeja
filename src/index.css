@@ -5,9 +5,9 @@
   --highlight-color: #DBC465;
   --dark-blue: #061943;
   --h1: 60px;
-  --h2: 44px;
-  --h3: 24px;
-  --p: 20px;
+  --h2: 40px;
+  --h3: 22px;
+  --p: 18px;
   --style-1: "Orbitron", sans-serif;
   --style-2: "Funnel Sans", sans-serif;
   --style-3: "Alexandria", sans-serif;
@@ -44,21 +44,21 @@ h1, h2, h3, h4, p, li, a{
 }
 
 .subtext{
-  font-size: 24px;
+  font-size: 20px;
   font-family: var(--style-2);
   text-shadow: none;
-  padding: 20px 0 50px;
+  padding: 10px 0 30px;
 }
 
 button{
-  height: 60px;
-  min-width: 250px;
-  max-width: 400px;
+  height: 50px;
+  min-width: 200px;
+  max-width: 300px;
   border-radius: 23px;
   border: 3px solid white;
   box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
   color:white;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: bold;
   transition: 0.3s ease-in-out;
   cursor: pointer;

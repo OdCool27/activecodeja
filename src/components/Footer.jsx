@@ -40,8 +40,8 @@ function Footer(){
                 </div>
                 <div className="column">
                     <h4 className="footer-heading">CONTACTS</h4>
-                    <a>activecodeja@hotmail.com</a>
-                    <a>Whatsapp</a>
+                    <a href="mailto:activecodeja@hotmail.com">activecodeja@hotmail.com</a>
+                    <a href="https://wa.me/18765686030" target="_blank">Whatsapp</a>
                 </div>
             </div>
 
